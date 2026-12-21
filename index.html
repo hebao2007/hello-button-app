@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Hello Button</title>
+</head>
+<body>
+  <button id="btn">Click me</button>
+  <p id="message"></p>
+
+  <script>
+    const button = document.getElementById("btn");
+    const msg = document.getElementById("message");
+
+    button.onclick = function () {
+      msg.textContent = "你好";
+    };
+  </script>
+</body>
+</html>
